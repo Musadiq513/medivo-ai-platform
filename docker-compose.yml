@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: sqlite:///./data/medivo.db
+      UPLOAD_DIR: /app/uploads
+    volumes:
+      - medivo-data:/app/data
+      - medivo-uploads:/app/uploads
+    ports:
+      - "8000:8000"
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+volumes:
+  medivo-data:
+  medivo-uploads:

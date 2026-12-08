@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE — NOT A REAL PATIENT
+Complete Blood Count (illustrative training data)
+Hemoglobin 13.8 g/dL (12.0 - 16.0)
+WBC 7.2 10^3/uL (4.0 - 11.0)
+Platelets 250 10^3/uL (150 - 450)
+This sample is fictional and must not be used for medical decisions.

@@ -1,0 +1,15 @@
+=== VERIFICATION REPORT ===
+Binary file backend/app/__pycache__/main.cpython-313.pyc matches
+backend/app/main.py:12:app = FastAPI(title=settings.app_name, version="1.0.0", description="Educational medical report analyzer API")
+Binary file backend/app/services/__pycache__/analyzer.cpython-313.pyc matches
+frontend/src/App.tsx:154:            <div className="floating-chip chip-two"><CheckCircle2 size={14} /> Educational Patient Guidance</div>
+frontend/src/App.tsx:162:            <div className="step"><span>STEP 03</span><h3>Plain-English Breakdown</h3><p>Review flagged markers, normal intervals, and clear educational explanations.</p></div>
+frontend/src/App.tsx:165:        <footer><span>MEDIVO AI · Educational Medical Report Analyzer</span><span>Not a substitute for professional medical diagnosis</span></footer>
+frontend/src/App.tsx:262:                  <h2>Educational Interpretation</h2>
+frontend/src/App.tsx:377:              <div className="disclaimer"><ShieldCheck size={18} /><span>{analysis?.disclaimer || "Educational summary only. Discuss all laboratory results with a qualified healthcare provider."}</span></div>
+frontend/src/App.tsx:393:        <footer className="app-footer">MEDIVO AI · Educational Medical Report Intelligence</footer>
+FAIL: Missing models
+FAIL: Missing routes
+FAIL: Missing observations in App.tsx
+FAIL: Missing Vitals UI
+PASS: Frontend production dist built
